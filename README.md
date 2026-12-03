@@ -1,6 +1,6 @@
 # Lab 6: Scanning
 
-**Name:** Zahirah
+**Name:** Siti Zahirah Amirah 
 **Class:** IKB21004 / IKB21403 — Vulnerability Analysis (L01-B04)
 **Week:** 7
 **Submission Due:** 4/12/2026
