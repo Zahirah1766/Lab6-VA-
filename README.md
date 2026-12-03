@@ -113,24 +113,22 @@ The Metasploit SYN port scanner and `nmap -sS` both send a SYN packet and read t
 
 ### Question 1 — packet1.pcap
 
-**Method:**Analysed packet1.pcap using Wireshark and filtered ICMP packets to inspect their data payloads. Identified an unusual hexadecimal string in one packet and decoded it using hexadecimal-to-ASCII conversion, followed by Base64 decoding.
+**Method:** Analysed packet1.pcap using Wireshark and filtered ICMP packets to inspect their data payloads. Identified an unusual hexadecimal string in one packet and decoded it using hexadecimal-to-ASCII conversion, followed by Base64 decoding.
 
-**Flag found:** SUCTF2023{ai_is_cool}
-**Evidence:** `ICMP packet 37 contained the hexadecimal string:
+**Flag found:** SUCTF2023{ai_is_cool}.
+
+**Evidence:** ICMP packet 37 contained the hexadecimal string:
 55315644564559794d44497a6532467058326c7a58324e7662327839
-
-
 After decoding it from hexadecimal and Base64, the flag SUCTF2023{ai_is_cool} was revealed.
 
 ### Question 2 — packet2.pcap
 
 **Method:** Analysed packet2.pcap using Wireshark and examined the TCP conversations. Identified an FTP file transfer containing a TinyURL link. Opened the link and examined the Google document to identify the hidden clue.
 
-**Flag found:** SUCTF2023{EX MACHINA AVA}
+**Flag found:** SUCTF2023{EX MACHINA AVA}.
+
 **Evidence:** The FTP control stream revealed the filename global_thermonuclear_war.gamerules.txt. Following TCP stream 2 revealed the TinyURL:
 https://tinyurl.com/yr5zprz4
-
-
 The linked Google document contained encoded text that decoded to EX MACHINA AVA, revealing the flag.
 
 ### Question 3 — Interpreting the Nmap output
