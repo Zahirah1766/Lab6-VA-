@@ -176,10 +176,11 @@ PORT    STATE SERVICE     VERSION
 4. **Exploit available?** Yes — public PoCs exist, e.g. the Metasploit module `auxiliary/admin/http/tomcat_ghostcat` and Exploit-DB 48143. Allows arbitrary file read, and RCE if file upload is possible.
 5. **CVE:** CVE-2020-1938
 
-> ⚠️ Verify items 1–4 against your own `Network_Scan.nessus` scan results and screenshot the relevant finding.
 
 ---
 
 ## Overall Findings & Interpretation
 
-`<2–4 sentences tying Lab A, B and C together — e.g. what scanning revealed about exposure, how results from different tools corroborated each other, and what the top remediation priorities are.>`
+## Overall Findings & Interpretation
+
+Overall, Labs A, B and C demonstrated how different cybersecurity tools and techniques can be used to identify and investigate potential security risks. Lab A used Nmap scanning to identify open ports, including port 8000, while Lab B used Metasploit to perform further security testing. The results highlighted the importance of comparing findings from different tools, as some tools may produce different results depending on their scanning methods and configurations. Lab C involved analysing network traffic using Wireshark and TShark to uncover hidden information, demonstrating the importance of inspecting packet contents and suspicious communications. The main remediation priorities are to close unnecessary open ports, secure exposed services, update vulnerable software, and continuously monitor network traffic.
